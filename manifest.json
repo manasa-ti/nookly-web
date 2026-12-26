@@ -3,7 +3,7 @@
     "short_name": "DuskPal",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#2F0552",
+    "background_color": "#080015",
     "theme_color": "#8b5cf6",
     "description": "DuskPal - Find people who get you.",
     "orientation": "portrait-primary",
